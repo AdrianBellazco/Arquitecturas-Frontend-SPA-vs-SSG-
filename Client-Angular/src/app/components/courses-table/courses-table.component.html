@@ -1,0 +1,22 @@
+<table>
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Nombre</th>
+      <th>Créditos</th>
+      <th>Semestre</th>
+      <th>Área</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (course of courses; track course.id) {
+      <tr>
+        <td>{{ course.id }}</td>
+        <td>{{ course.name }}</td>
+        <td>{{ course.credits }}</td>
+        <td>{{ course.semester }}</td>
+        <td>{{ course.area }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

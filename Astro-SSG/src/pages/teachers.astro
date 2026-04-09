@@ -1,0 +1,31 @@
+---
+import { TEACHERS } from "@data/Teachers";
+import type { Teacher } from "@interfaces/Teachers";
+import MainLayout from "@layouts/MainLayout.astro";
+
+const teachers: Teacher[] = TEACHERS;
+---
+<MainLayout>
+  <table class="table table-striped border">
+    <thead>
+      <tr>
+        <th scope="col">Id</th>
+        <th scope="col">Nombre</th>
+        <th scope="col">Apellido</th>
+        <th scope="col">Email</th>
+        <th scope="col">Departamento</th>
+      </tr>
+    </thead>
+    <tbody>
+      {teachers.map((teacher) => (
+        <tr>
+          <th scope="row">{teacher.id}</th>
+          <td>{teacher.name}</td>
+          <td>{teacher.lastname}</td>
+          <td>{teacher.email}</td>
+          <td>{teacher.department}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</MainLayout>

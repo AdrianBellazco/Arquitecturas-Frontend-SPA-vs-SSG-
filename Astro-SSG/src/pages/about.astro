@@ -1,0 +1,17 @@
+---
+import Badge from "@components/shared/Badge.astro";
+import MainLayout from "@layouts/MainLayout.astro";
+
+const appName = 'Astro Client';
+const version = '1.0.0';
+const author = 'Adrian Saavedra - Ingeniería de Sistemas';
+const technology = 'Astro SSG';
+---
+<MainLayout>
+  <h1>Acerca de la Aplicación</h1>
+  <hr>
+  <p>Nombre: <strong>{appName}</strong></p>
+  <p>Versión: <strong>{version}</strong></p>
+  <p>Autor: <strong>{author}</strong></p>
+  <p>Tecnología: <Badge text={technology} type="primary" /></p>
+</MainLayout>
